@@ -43,8 +43,8 @@ class KbRun { public static void main(String[] kbArgs) { final java.io.PrintStre
 
 // TeaVM runs on WasmGC: a few JVM checks surface as wasm traps. Give back the JVM's exception.
 const TRAPS: [RegExp, string][] = [
-  [/null reference|null is not an object|Cannot read propert/i, 'java.lang.NullPointerException'],
-  [/Out of bounds array/i, 'java.lang.ArrayIndexOutOfBoundsException'],
+  [/null reference|null pointer|null is not an object|Cannot read propert/i, 'java.lang.NullPointerException'],
+  [/out of bounds array|array element access out of bounds|array index out of bounds/i, 'java.lang.ArrayIndexOutOfBoundsException'],
   [/Maximum call stack|too much recursion|call stack exhausted/i, 'java.lang.StackOverflowError'],
   [/divide by zero|integer divide|Division by zero/i, 'java.lang.ArithmeticException: / by zero'],
 ];
