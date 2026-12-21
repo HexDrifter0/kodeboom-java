@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://kodeboom-java.pages.dev/sitemap.xml
