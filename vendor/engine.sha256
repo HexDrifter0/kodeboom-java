@@ -1,0 +1,5 @@
+b3c198b5f221da46b40725aeb835248428e7f2a8fc15d2d0eb71949a1fb92b14  vendor/worker-java.js
+2148f03d1ff554c8114d434cb826d4c4abad9d898df82f9115daa6ac1be16dba  public/teavm/compile-classlib-teavm.bin
+bad2b9856e263d185d09bb377daa85f25a09598da8b2854111e3db5358dc3dc8  public/teavm/compiler.wasm
+aaa8c0b6fec394dbbf8a5f900a66824e554c7157cc9e8a402f37a4a7df144c73  public/teavm/compiler.wasm-deobfuscator.wasm
+f677a5f6a2e9daa94a1438982737e7778777cf23ec93eca303e49aa9dee45a16  public/teavm/runtime-classlib-teavm.bin
